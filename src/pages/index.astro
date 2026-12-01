@@ -2,6 +2,8 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import authorImg from '../assets/portrait3.jpg';
 import { formatDatum, getArtloungeTermine } from '../lib/artlounge';
+import { Image } from 'astro:assets';
+import raumFoto from '../assets/artlounge/raum.jpg';
 
 const { kommend: artloungeKommend } = await getArtloungeTermine();
 const naechsterAbend = artloungeKommend[0];
@@ -34,7 +36,9 @@ const naechsterAbend = artloungeKommend[0];
     .uni-card:hover .enter-link{color:var(--gold)}
 
     .lounge-section{padding:8rem 0;background:var(--dark);color:#cbd5e1}
-    .lounge-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+    .lounge-inner{display:grid;grid-template-columns:1.1fr 1fr;gap:5rem;align-items:center}
+    .lounge-photo img{display:block;width:100%;height:auto;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+    .lounge-text h2{margin-bottom:1.25rem}.lounge-text > p{margin-bottom:2.5rem}
     .lounge-label{font-family:'Lato',sans-serif;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.25em;color:var(--gold);display:block;margin-bottom:1.5rem}
     .lounge-section h2{font-family:'Crimson Text',serif;font-size:clamp(2.4rem,5vw,3.4rem);font-weight:300;color:#fff;line-height:1.05;margin-bottom:1.5rem}
     .lounge-section p{font-family:'Lora',serif;font-size:1.1rem;line-height:1.9;color:#cbd5e1}
@@ -165,11 +169,13 @@ const naechsterAbend = artloungeKommend[0];
 
   <section class="lounge-section">
     <div class="container lounge-inner">
-      <div>
+      <a href="/artlounge" class="lounge-photo" aria-label="Zur CAMALEO ArtLounge">
+        <Image src={raumFoto} alt="Die CAMALEO ArtLounge: Flügel, Stuhlreihen und Bilder an den Wänden in violettem Licht" widths={[640, 960]} sizes="(max-width: 950px) 100vw, 560px" />
+      </a>
+      <div class="lounge-text">
         <span class="lounge-label">Ein Ort in Frankfurt</span>
         <h2>CAMALEO ArtLounge</h2>
         <p>Ein kleiner Flügel, ein paar Stühle, ein Stadthaus in Frankfurt. Hier werden Texte gelesen, Konzerte gespielt und Bilder gezeigt – nah genug, dass niemand in der letzten Reihe sitzt.</p>
-      </div>
       <div class="lounge-next">
         {naechsterAbend ? (
           <>
@@ -185,6 +191,7 @@ const naechsterAbend = artloungeKommend[0];
             <a href="/artlounge" class="lounge-link">Die ArtLounge entdecken &rarr;</a>
           </>
         )}
+      </div>
       </div>
     </div>
   </section>
