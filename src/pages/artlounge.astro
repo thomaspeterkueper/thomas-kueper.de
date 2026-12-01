@@ -1,0 +1,229 @@
+---
+// Pfad: src/pages/artlounge.astro
+// Die CAMALEO ArtLounge – Thomas' Frankfurter Ort für Konzerte, Lesungen und Ausstellungen.
+// Termine kommen aus src/content/artlounge/ (Vorlage: _vorlage.md).
+import BaseLayout from '../layouts/BaseLayout.astro';
+import { ARTLOUNGE, artloungeMailto, formatDatum, getArtloungeTermine } from '../lib/artlounge';
+
+const { kommend, vergangen } = await getArtloungeTermine();
+
+const tag = (d: Date) => new Intl.DateTimeFormat('de-DE', { day: '2-digit', timeZone: 'Europe/Berlin' }).format(d);
+const monat = (d: Date) => new Intl.DateTimeFormat('de-DE', { month: 'short', timeZone: 'Europe/Berlin' }).format(d).replace('.', '');
+const jahr = (d: Date) => new Intl.DateTimeFormat('de-DE', { year: 'numeric', timeZone: 'Europe/Berlin' }).format(d);
+
+const place = {
+  '@type': 'Place',
+  name: ARTLOUNGE.name,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: ARTLOUNGE.street,
+    postalCode: ARTLOUNGE.postalCode,
+    addressLocality: ARTLOUNGE.city,
+    addressCountry: 'DE',
+  },
+};
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    { ...place, url: 'https://thomas-kueper.de/artlounge' },
+    ...kommend.map((t) => ({
+      '@type': 'Event',
+      name: t.data.title,
+      startDate: t.data.datum.toISOString().slice(0, 10) + (t.data.uhrzeit ? `T${t.data.uhrzeit}` : ''),
+      description: t.data.description,
+      eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
+      location: place,
+      organizer: { '@type': 'Person', name: 'Thomas Peter Küper', url: 'https://thomas-kueper.de' },
+    })),
+  ],
+};
+---
+
+<BaseLayout
+  title="CAMALEO ArtLounge"
+  description="Die CAMALEO ArtLounge in Frankfurt am Main – ein kleiner Raum mit Flügel für Konzerte, Lesungen und Ausstellungen von und mit Thomas Peter Küper.">
+  <style>
+    .al-hero{padding:8rem 0 6rem;background:var(--bg-soft);border-bottom:1px solid var(--border);text-align:center}
+    .al-label{font-family:'Lato',sans-serif;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.3em;color:var(--gold-text);display:block;margin-bottom:1.5rem}
+    .al-hero h1{font-size:clamp(3rem,7vw,4.8rem);font-weight:300;line-height:1;margin-bottom:2rem}
+    .al-lead{font-family:'Lora',serif;font-style:italic;font-size:1.3rem;color:var(--text-muted);max-width:640px;margin:0 auto;line-height:1.7}
+
+    .al-section{padding:7rem 0;border-bottom:1px solid var(--border)}
+    .al-section h2{font-size:2.6rem;font-weight:300;margin-bottom:3rem}
+
+    .al-intro{display:grid;grid-template-columns:1fr 360px;gap:5rem;align-items:start}
+    .al-intro p{font-size:1.15rem;line-height:1.95;margin-bottom:1.75rem}
+    .al-card{border:1px solid var(--border);border-top:3px solid var(--gold);padding:2.5rem;background:#fff}
+    .al-card .al-label{margin-bottom:1.25rem}
+    .al-card address{font-style:normal;font-family:'Crimson Text',serif;font-size:1.5rem;line-height:1.45;margin-bottom:1.25rem}
+    .al-card p{font-family:'Lora',serif;font-size:.95rem;color:var(--text-muted);line-height:1.75;margin-bottom:1.75rem}
+    .al-link{font-family:'Lato',sans-serif;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--text);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px;transition:color .3s}
+    .al-link:hover{color:var(--gold-text)}
+
+    .al-formats{display:grid;grid-template-columns:repeat(3,1fr);gap:2.5rem}
+    .al-format{border-left:2px solid var(--border);padding-left:1.75rem;transition:border-color .3s}
+    .al-format:hover{border-left-color:var(--gold)}
+    .al-format h3{font-size:1.9rem;font-weight:300;margin-bottom:.75rem}
+    .al-format p{font-family:'Lora',serif;font-size:1rem;color:#555;line-height:1.8;font-style:italic;margin-bottom:1.25rem}
+
+    .al-list{list-style:none;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--border)}
+    .al-event{display:grid;grid-template-columns:110px 1fr;gap:2.5rem;padding:2.5rem 0;border-bottom:1px solid var(--border)}
+    .al-date{text-align:center;font-family:'Lato',sans-serif}
+    .al-date .d{display:block;font-family:'Crimson Text',serif;font-size:3rem;line-height:1}
+    .al-date .m{display:block;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--gold-text);margin-top:.4rem}
+    .al-date .y{display:block;font-size:.65rem;color:var(--text-muted);letter-spacing:.15em}
+    .al-type{font-family:'Lato',sans-serif;font-size:.6rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--gold-text);display:block;margin-bottom:.5rem}
+    .al-event h3{font-size:1.8rem;font-weight:300;line-height:1.2;margin-bottom:.6rem}
+    .al-event p{font-family:'Lora',serif;color:#555;line-height:1.8;margin-bottom:.4rem}
+    .al-meta{font-family:'Lato',sans-serif;font-size:.85rem;color:var(--text-muted)}
+    .al-event .al-actions{margin-top:1.25rem;display:flex;gap:2rem;flex-wrap:wrap}
+    .al-past .al-event{grid-template-columns:110px 1fr;padding:1.75rem 0}
+    .al-past .al-event h3{font-size:1.45rem}
+    .al-past .al-date .d{font-size:2.2rem}
+
+    .al-empty{max-width:680px;font-family:'Lora',serif;font-size:1.1rem;line-height:1.9;color:var(--text-muted);font-style:italic}
+    .al-empty a{color:var(--text);font-style:normal}
+
+    .al-quote{padding:8rem 0;background:var(--bg-soft);text-align:center}
+    .al-quote blockquote{font-family:'Crimson Text',serif;font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:300;font-style:italic;color:var(--text);max-width:820px;margin:0 auto;line-height:1.35}
+    .al-quote .footer-divider{width:40px;height:1px;background:var(--gold);margin:2.5rem auto}
+    .al-quote a{font-family:'Lato',sans-serif;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:var(--text);text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px}
+    .al-quote a:hover{color:var(--gold-text)}
+
+    @media(max-width:950px){
+      .al-intro{grid-template-columns:1fr;gap:3rem}
+      .al-formats{grid-template-columns:1fr;gap:2.5rem}
+      .al-section{padding:5rem 0}
+      .al-hero{padding:6rem 0 4.5rem}
+    }
+    @media(max-width:560px){
+      .al-event,.al-past .al-event{grid-template-columns:64px 1fr;gap:1.25rem}
+      .al-date .d{font-size:2.2rem}
+      .al-section h2{font-size:2.1rem}
+    }
+  </style>
+
+  <section class="al-hero">
+    <div class="container">
+      <span class="al-label">Ein Ort in Frankfurt am Main</span>
+      <h1>CAMALEO ArtLounge</h1>
+      <p class="al-lead">Ein Flügel, ein paar Stühle – und niemand sitzt in der letzten Reihe.</p>
+    </div>
+  </section>
+
+  <section class="al-section">
+    <div class="container al-intro">
+      <div>
+        <p>Im Erdgeschoss eines Frankfurter Stadthauses steht ein kleiner Flügel. Davor ein paar Stühle – nicht viele, aber genug. Hier finden kleine Konzerte, Lesungen und Ausstellungen statt, so nah, dass man den Atem vor dem ersten Ton hört.</p>
+        <p>Die ArtLounge ist der Ort, an dem meine Arbeit auf Menschen trifft. Was am Schreibtisch, am Flügel oder in Gedanken entsteht, bekommt hier einen Raum – und oft erst durch die Gäste seine eigentliche Form.</p>
+      </div>
+      <aside class="al-card" aria-label="Adresse und Kontakt">
+        <span class="al-label">Besuch</span>
+        <address>
+          {ARTLOUNGE.name}<br />
+          {ARTLOUNGE.street}<br />
+          {ARTLOUNGE.postalCode} {ARTLOUNGE.city}
+        </address>
+        <p>Die Plätze sind begrenzt – eine kurze Nachricht vorab genügt.</p>
+        <a href={artloungeMailto()} class="al-link">Nachricht schreiben &rarr;</a>
+      </aside>
+    </div>
+  </section>
+
+  <section class="al-section">
+    <div class="container">
+      <span class="al-label">Was hier stattfindet</span>
+      <h2>Drei Formen, ein Raum</h2>
+      <div class="al-formats">
+        <div class="al-format">
+          <h3>Konzerte</h3>
+          <p>Musik in Hörweite: kleine Abende am Flügel, bei denen jede Pause mitklingt.</p>
+          <a href="/kontrakomologie" class="al-link">Wie ich Musik höre &rarr;</a>
+        </div>
+        <div class="al-format">
+          <h3>Lesungen</h3>
+          <p>Texte, die laut gelesen werden wollen – aus Romanen und Essays, mit Zeit für das Gespräch danach.</p>
+          <a href="/romane" class="al-link">Zu den Büchern &rarr;</a>
+        </div>
+        <div class="al-format">
+          <h3>Ausstellungen</h3>
+          <p>Arbeiten an den Wänden, die man sich in Ruhe ansehen kann – ohne Gedränge, mit Zeit für jedes Bild.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="al-section" id="programm">
+    <div class="container">
+      <span class="al-label">Programm</span>
+      <h2>Kommende Abende</h2>
+      {kommend.length > 0 ? (
+        <ul class="al-list">
+          {kommend.map((t) => (
+            <li class="al-event">
+              <div class="al-date" aria-hidden="true">
+                <span class="d">{tag(t.data.datum)}</span>
+                <span class="m">{monat(t.data.datum)}</span>
+                <span class="y">{jahr(t.data.datum)}</span>
+              </div>
+              <div>
+                <span class="al-type">{t.data.art}</span>
+                <h3>{t.data.title}</h3>
+                <p>{t.data.description}</p>
+                <span class="al-meta">
+                  {formatDatum(t.data.datum)}{t.data.uhrzeit && ` · ${t.data.uhrzeit} Uhr`}{t.data.mitwirkende && ` · ${t.data.mitwirkende}`}
+                </span>
+                <div class="al-actions">
+                  {t.data.anmeldung && (
+                    <a href={artloungeMailto(`Anmeldung: ${t.data.title}`)} class="al-link">Platz anfragen &rarr;</a>
+                  )}
+                  {t.data.werk && <a href={t.data.werk} class="al-link">Zum Werk &rarr;</a>}
+                </div>
+              </div>
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p class="al-empty">
+          Gerade ist kein Abend angekündigt. Wer erfahren möchte, wann der Flügel wieder geöffnet wird, schreibt mir einfach eine <a href={artloungeMailto('ArtLounge – Bitte informieren')}>kurze Nachricht</a>.
+        </p>
+      )}
+    </div>
+  </section>
+
+  {vergangen.length > 0 && (
+    <section class="al-section al-past">
+      <div class="container">
+        <span class="al-label">Rückblick</span>
+        <h2>Vergangene Abende</h2>
+        <ul class="al-list">
+          {vergangen.map((t) => (
+            <li class="al-event">
+              <div class="al-date" aria-hidden="true">
+                <span class="d">{tag(t.data.datum)}</span>
+                <span class="m">{monat(t.data.datum)}</span>
+                <span class="y">{jahr(t.data.datum)}</span>
+              </div>
+              <div>
+                <span class="al-type">{t.data.art}</span>
+                <h3>{t.data.title}</h3>
+                <span class="al-meta">{formatDatum(t.data.datum)}{t.data.mitwirkende && ` · ${t.data.mitwirkende}`}</span>
+              </div>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
+  )}
+
+  <section class="al-quote">
+    <div class="container">
+      <blockquote>„Echte Verbindung entsteht dort, wo Welten einander antworten.“</blockquote>
+      <div class="footer-divider"></div>
+      <a href="/ueber-mich">Über mich &rarr;</a>
+    </div>
+  </section>
+
+  <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+</BaseLayout>

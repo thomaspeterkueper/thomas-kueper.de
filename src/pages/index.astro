@@ -1,6 +1,10 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import authorImg from '../assets/portrait3.jpg';
+import { formatDatum, getArtloungeTermine } from '../lib/artlounge';
+
+const { kommend: artloungeKommend } = await getArtloungeTermine();
+const naechsterAbend = artloungeKommend[0];
 ---
 
 <BaseLayout title="Home" description="Thomas Peter Küper — Autor, Weltenbauer und Entwickler von Ideen.">
@@ -28,6 +32,19 @@ import authorImg from '../assets/portrait3.jpg';
     .uni-card p{font-family:'Lora',serif;font-style:italic;font-size:1rem;color:#555;line-height:1.7}
     .uni-card .enter-link{display:inline-block;margin-top:2rem;font-family:'Lato',sans-serif;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:2px;color:var(--text);border-bottom:1px solid var(--gold);padding-bottom:4px;transition:color .3s}
     .uni-card:hover .enter-link{color:var(--gold)}
+
+    .lounge-section{padding:8rem 0;background:var(--dark);color:#cbd5e1}
+    .lounge-inner{display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:center}
+    .lounge-label{font-family:'Lato',sans-serif;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.25em;color:var(--gold);display:block;margin-bottom:1.5rem}
+    .lounge-section h2{font-family:'Crimson Text',serif;font-size:clamp(2.4rem,5vw,3.4rem);font-weight:300;color:#fff;line-height:1.05;margin-bottom:1.5rem}
+    .lounge-section p{font-family:'Lora',serif;font-size:1.1rem;line-height:1.9;color:#cbd5e1}
+    .lounge-next{border-left:2px solid var(--gold);padding-left:2rem}
+    .lounge-next .lounge-label{margin-bottom:.9rem}
+    .lounge-next h3{font-family:'Crimson Text',serif;font-size:1.9rem;font-weight:300;color:#fff;line-height:1.2;margin-bottom:.6rem}
+    .lounge-next p{font-size:1rem;font-style:italic;margin-bottom:2rem}
+    .lounge-link{font-family:'Lato',sans-serif;font-size:.7rem;font-weight:700;text-transform:uppercase;letter-spacing:.2em;color:#fff;text-decoration:none;border-bottom:1px solid var(--gold);padding-bottom:4px;transition:color .3s}
+    .lounge-link:hover{color:var(--gold)}
+    @media(max-width:950px){.lounge-inner{grid-template-columns:1fr;gap:3rem}.lounge-section{padding:6rem 0}}
 
     .archiv-section{padding:6rem 0;background:var(--bg-soft);border-top:1px solid var(--border);text-align:center}
     .archiv-inner{max-width:680px;margin:0 auto}.archiv-label{font-family:'Lato',sans-serif;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:.25em;color:var(--gold-text);display:block;margin-bottom:1.5rem}
@@ -135,6 +152,32 @@ import authorImg from '../assets/portrait3.jpg';
           <p>Omnizedenz, AVI, Mishkenaz und die Modelle hinter vielen Texten.</p>
           <span class="enter-link">Grundlagen lesen</span>
         </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="lounge-section">
+    <div class="container lounge-inner">
+      <div>
+        <span class="lounge-label">Ein Ort in Frankfurt</span>
+        <h2>CAMALEO ArtLounge</h2>
+        <p>Ein kleiner Flügel, ein paar Stühle, ein Stadthaus in Frankfurt. Hier werden Texte gelesen, Konzerte gespielt und Bilder gezeigt – nah genug, dass niemand in der letzten Reihe sitzt.</p>
+      </div>
+      <div class="lounge-next">
+        {naechsterAbend ? (
+          <>
+            <span class="lounge-label">Nächster Abend &middot; {formatDatum(naechsterAbend.data.datum)}</span>
+            <h3>{naechsterAbend.data.title}</h3>
+            <p>{naechsterAbend.data.description}</p>
+            <a href="/artlounge#programm" class="lounge-link">Zum Programm &rarr;</a>
+          </>
+        ) : (
+          <>
+            <span class="lounge-label">Konzerte &middot; Lesungen &middot; Ausstellungen</span>
+            <p>Was am Schreibtisch und am Flügel entsteht, trifft hier auf Menschen.</p>
+            <a href="/artlounge" class="lounge-link">Die ArtLounge entdecken &rarr;</a>
+          </>
+        )}
       </div>
     </div>
   </section>

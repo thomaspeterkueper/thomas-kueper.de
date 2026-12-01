@@ -25,6 +25,9 @@ Schwerpunkte: Science-Fiction, spekulative Philosophie, Resonanz-Theorie, Welten
 - https://thomas-kueper.de/texte/was-von-uns-bleibt – Essayreihe „Was von uns bleibt“ (Erinnerung, Vergessen, Wehmut), 2026: „Das vergessene Ich“, „Was nicht mehr gespielt wird“, „Wehmut“
 - https://thomas-kueper.de/texte/autobiografische-resonanz – „Autobiografische Resonanz“ (philosophische Vertiefung der Reihe, Omnizedenz), 2026
 
+### Ort
+- https://thomas-kueper.de/artlounge – CAMALEO ArtLounge, Mörfelder Landstraße 103, 60598 Frankfurt am Main: kleiner Raum mit Flügel für Konzerte, Lesungen und Ausstellungen; Programm und Rückblick
+
 ### Philosophie & Sachtexte
 - https://thomas-kueper.de/philosophie/
 - https://thomas-kueper.de/sachbuecher/
@@ -44,4 +47,4 @@ Schwerpunkte: Science-Fiction, spekulative Philosophie, Resonanz-Theorie, Welten
 - Kerninhalte sind statisch auslieferbar.
 - Strukturierte, semantische Seitenstruktur für Suchmaschinen und KI-Crawler bevorzugt.
 
-Letzte Aktualisierung: 26.06.2026
+Letzte Aktualisierung: 01.12.2026
