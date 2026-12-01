@@ -15,6 +15,8 @@
 #   art          Konzert | Lesung | Ausstellung | Gespräch | Abend
 #   description  ein bis zwei Sätze für die Programmliste
 #   mitwirkende  optional, z. B. "Thomas Peter Küper (Flügel)"
+#   bild         optional, Bild nur für diesen Abend, z. B. "../../assets/artlounge/2027-01-15.jpg"
+#   bildAlt      kurze Bildbeschreibung, wenn ein Bild gesetzt ist
 #   anmeldung    true = Hinweis „Anmeldung per Mail“ wird angezeigt
 #   draft        true = noch nicht veröffentlichen
 title: "Titel des Abends"

@@ -71,13 +71,15 @@ const texte = defineCollection({
 // Termine der CAMALEO ArtLounge – eine Datei pro Abend, Vorlage: src/content/artlounge/_vorlage.md
 const artlounge = defineCollection({
   type: 'content',
-  schema: z.object({
+  schema: ({ image }) => z.object({
     title: z.string(),
     datum: z.coerce.date(),
     uhrzeit: z.string().optional(),
     art: z.enum(['Konzert', 'Lesung', 'Ausstellung', 'Gespräch', 'Abend']),
     description: z.string(),
     mitwirkende: z.string().optional(),
+    bild: image().optional(),
+    bildAlt: z.string().optional(),
     anmeldung: z.boolean().default(true),
     draft: z.boolean().default(false),
   }),
