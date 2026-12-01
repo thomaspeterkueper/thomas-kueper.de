@@ -2,6 +2,11 @@
 // Pfad: src/pages/ueber-mich.astro
 import BaseLayout from '../layouts/BaseLayout.astro';
 import authorPortrait from '../assets/portrait2.jpg';
+
+// SoundCloud: Profil (alle öffentlichen Tracks). Für eine Auswahl hier die URL einer SoundCloud-Playlist eintragen.
+const SOUNDCLOUD_URL = 'https://soundcloud.com/thomas-kueper';
+const SOUNDCLOUD_PLAYER = `https://w.soundcloud.com/player/?url=${encodeURIComponent(SOUNDCLOUD_URL)}&color=%23c9a961&auto_play=false&hide_related=true&show_comments=false&show_user=true&show_reposts=false&visual=false`;
+const PICDROP_URL = 'https://www.picdrop.com/thomaskueper';
 ---
 
 <BaseLayout title="Über mich" description="Thomas Peter Küper – Autor, Komponist, Weltenbauer und IT-Consultant.">
@@ -16,6 +21,16 @@ import authorPortrait from '../assets/portrait2.jpg';
     .disciplines { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 4rem; margin-bottom: 10rem; }
     .disc-card h3 { font-size: 1.6rem; color: var(--gold); text-transform: uppercase; margin-bottom:1rem; }
     .disc-card p { font-size: 1rem; line-height: 1.8; color: var(--text-muted); }
+    .listen { margin: -4rem 0 8rem; }
+    .listen h2 { font-size: 2.2rem; margin-bottom: 1rem; }
+    .listen > p { color: var(--text-muted); margin-bottom: 2rem; }
+    .sc-consent { border: 1px solid var(--border); border-top: 3px solid var(--gold); background: var(--bg-soft); padding: 2.5rem; text-align: center; }
+    .sc-consent p { font-size: .95rem; color: var(--text-muted); max-width: 560px; margin: 0 auto 1.5rem; line-height: 1.8; }
+    .sc-consent button { font-family: 'Lato', sans-serif; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .2em; background: var(--text); color: #fff; border: 0; padding: 1rem 2rem; cursor: pointer; transition: background .3s; }
+    .sc-consent button:hover { background: var(--gold); }
+    .sc-consent a, .listen-links a { color: var(--gold-text); text-decoration: none; border-bottom: 1px solid var(--gold); }
+    .sc-frame { width: 100%; height: 450px; border: 0; display: block; }
+    .listen-links { margin-top: 1.25rem; font-family: 'Lato', sans-serif; font-size: .8rem; letter-spacing: .05em; }
     @media (max-width: 900px) { .split-section { grid-template-columns: 1fr; } .portrait-box { max-width: 280px; margin: 0 auto 3rem; } }
   </style>
 
@@ -34,6 +49,7 @@ import authorPortrait from '../assets/portrait2.jpg';
         <p>Mich interessieren dieselben Fragen in verschiedenen Formen: Wie entstehen Bedeutung, Erinnerung und Verbindung? In Netzwerken. In Geschichten. In Menschen. Die Grenzen zwischen den Disziplinen – Technik, Philosophie, Literatur, Musik – sind für mich keine Grenzen, sondern Resonanzflächen.</p>
         <p>Ich lebe zwischen dem Sauerland und Frankfurt, reise wenn möglich nach Asien, sammle historische Karten und schreibe meistens nachts.</p>
         <p>In Frankfurt gibt es die <a href="/artlounge" style="color:var(--gold-text); text-decoration:none; border-bottom:1px solid var(--gold);">CAMALEO ArtLounge</a> – einen kleinen Raum mit Flügel für Konzerte, Lesungen und Ausstellungen. Dort trifft, was ich schreibe und spiele, auf Menschen.</p>
+        <p>Bei Konzerten bin ich oft mit der Kamera unterwegs – meine Fotos zeige ich auf <a href={PICDROP_URL} rel="noopener" style="color:var(--gold-text); text-decoration:none; border-bottom:1px solid var(--gold);">picdrop</a>.</p>
       </div>
     </div>
 
@@ -56,10 +72,32 @@ import authorPortrait from '../assets/portrait2.jpg';
       </div>
     </div>
 
+    <section class="listen" id="hoeren">
+      <h2>Hören</h2>
+      <p>Was am Flügel und im Studio entsteht – Stücke, Skizzen und Lieder.</p>
+      <div class="sc-consent" id="scConsent">
+        <p>Der Player wird von SoundCloud geladen. Erst mit dem Klick werden Daten an SoundCloud übertragen. Mehr dazu in der <a href="/datenschutz">Datenschutzerklärung</a>.</p>
+        <button type="button" id="scLoad" data-src={SOUNDCLOUD_PLAYER}>Musik laden</button>
+      </div>
+      <p class="listen-links"><a href={SOUNDCLOUD_URL} rel="noopener">Direkt auf SoundCloud hören →</a></p>
+    </section>
+
     <section style="text-align:center; margin-bottom:8rem;">
       <h2 style="font-size:2.2rem; margin-bottom:1.5rem;">Das gedankliche Dach</h2>
       <p style="max-width:700px; margin:0 auto 2.5rem; color:var(--text-muted);">Alle diese Arbeiten kreisen um dieselbe Grundfrage: Woraus entsteht Wirklichkeit – und wie hört man ihr zu? Die Philosophie der <strong>Omnizedenz</strong> ist mein Versuch einer Antwort. Die Kontrakomologie ist ihre musikalische und literarische Praxis.</p>
       <a href="/grundlagen" style="color:var(--gold); text-decoration:none; font-weight:bold; border-bottom:1px solid var(--gold); padding-bottom:5px;">Die Grundlagen entdecken →</a>
     </section>
   </article>
+  <script is:inline>
+    document.getElementById('scLoad')?.addEventListener('click', (e) => {
+      const box = document.getElementById('scConsent');
+      const frame = document.createElement('iframe');
+      frame.className = 'sc-frame';
+      frame.title = 'SoundCloud-Player';
+      frame.allow = 'autoplay';
+      frame.loading = 'lazy';
+      frame.src = e.currentTarget.dataset.src;
+      box.replaceWith(frame);
+    });
+  </script>
 </BaseLayout>
