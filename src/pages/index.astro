@@ -1,10 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import authorImg from '../assets/portrait3.jpg';
-import { formatDatum, getArtloungeTermine } from '../lib/artlounge';
-
-const { kommend: artloungeKommend } = await getArtloungeTermine();
-const naechsterAbend = artloungeKommend[0];
 ---
 
 <BaseLayout title="Home" description="Thomas Peter Küper – Autor, Weltenbauer und Entwickler von Ideen.">
@@ -171,20 +167,9 @@ const naechsterAbend = artloungeKommend[0];
         <p>Ein kleiner Flügel, ein paar Stühle, ein Stadthaus in Frankfurt. Hier werden Texte gelesen, Konzerte gespielt und Bilder gezeigt – nah genug, dass niemand in der letzten Reihe sitzt.</p>
       </div>
       <div class="lounge-next">
-        {naechsterAbend ? (
-          <>
-            <span class="lounge-label">Nächster Abend &middot; {formatDatum(naechsterAbend.data.datum)}</span>
-            <h3>{naechsterAbend.data.title}</h3>
-            <p>{naechsterAbend.data.description}</p>
-            <a href="/artlounge#programm" class="lounge-link">Zum Programm &rarr;</a>
-          </>
-        ) : (
-          <>
-            <span class="lounge-label">Konzerte &middot; Lesungen &middot; Ausstellungen</span>
-            <p>Was am Schreibtisch und am Flügel entsteht, trifft hier auf Menschen.</p>
-            <a href="/artlounge" class="lounge-link">Die ArtLounge entdecken &rarr;</a>
-          </>
-        )}
+        <span class="lounge-label">Konzerte &middot; Lesungen &middot; Ausstellungen</span>
+        <p>Was am Schreibtisch und am Flügel entsteht, trifft hier auf Menschen.</p>
+        <a href="/artlounge" class="lounge-link">Die ArtLounge entdecken &rarr;</a>
       </div>
     </div>
   </section>
