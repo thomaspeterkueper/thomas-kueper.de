@@ -14,7 +14,7 @@ const { item } = Astro.props;
 const { Content } = await item.render();
 ---
 
-<BaseLayout title={`${item.data.title} — Sachbuch`} description={item.data.description ?? ''}>
+<BaseLayout title={`${item.data.title} – Sachbuch`} description={item.data.description ?? ''}>
   <article class="container" style="max-width: 950px; margin: 0 auto; padding: 6rem 2rem; line-height: 1.9;">
     <h1>{item.data.title}</h1>
 

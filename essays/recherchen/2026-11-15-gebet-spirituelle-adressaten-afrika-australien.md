@@ -42,18 +42,18 @@ Die Tiwi-Fallstudie mahnt, „Konversion“ nicht als bloße Einbahnstraße zu l
 
 ## Quellen / erste Recherche
 
-- Harvard Divinity Bulletin: *Rethinking the Study of African Indigenous Religions* — https://bulletin.hds.harvard.edu/rethinking-the-study-of-african-indigenous-religions/
-- Pew Research Center (2010): *Tolerance and Tension: Islam and Christianity in Sub-Saharan Africa* — https://www.pewresearch.org/religion/2010/04/15/executive-summary-islam-and-christianity-in-sub-saharan-africa/
-- Pew Research Center (2025): *Religion in Sub-Saharan Africa* — https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/
-- *Conversion to Christianity in African History before Colonial Modernity* — https://journals.sagepub.com/doi/10.1177/097194580901200204
-- *Missions, Education and Conversion in Colonial Africa* — https://aehnetwork.org/working-papers/missions-education-and-conversion-in-colonial-africa/
-- *The significance of African oral tradition in the making of African Christianity* — https://scielo.org.za/scielo.php?pid=S0259-94222021000200032&script=sci_arttext
-- *“Get Up … Take the Child … and Escape to Egypt”: Transforming Christianity into a Non-Western Religion in Africa* — https://onlinelibrary.wiley.com/doi/10.1111/j.1758-6631.2011.00077.x
-- AIATSIS: *First Peoples of Australia* — https://aiatsis.gov.au/explore/first-peoples-australia
-- AIATSIS: *Welcome to Country* — https://aiatsis.gov.au/explore/welcome-country
-- Queensland Curriculum: *Aboriginal lore* — https://www.qcaa.qld.edu.au/about/k-12-policies/aboriginal-torres-strait-islander-perspectives/resources/aboriginal-lore
-- Australian Indigenous HealthInfoNet: *Country, culture and spirituality* — https://healthinfonet.ecu.edu.au/learn/health-topics/social-and-emotional-wellbeing/country-culture-spirituality/
-- *Going Native: Converting Narratives in Tiwi Histories of Twentieth-Century Missions* — https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/going-native-converting-narratives-in-tiwi-histories-of-twentiethcentury-missions/E65068C986A217320763EA95BA44F5A0
+- Harvard Divinity Bulletin: *Rethinking the Study of African Indigenous Religions* – https://bulletin.hds.harvard.edu/rethinking-the-study-of-african-indigenous-religions/
+- Pew Research Center (2010): *Tolerance and Tension: Islam and Christianity in Sub-Saharan Africa* – https://www.pewresearch.org/religion/2010/04/15/executive-summary-islam-and-christianity-in-sub-saharan-africa/
+- Pew Research Center (2025): *Religion in Sub-Saharan Africa* – https://www.pewresearch.org/religion/2025/06/09/religion-in-sub-saharan-africa/
+- *Conversion to Christianity in African History before Colonial Modernity* – https://journals.sagepub.com/doi/10.1177/097194580901200204
+- *Missions, Education and Conversion in Colonial Africa* – https://aehnetwork.org/working-papers/missions-education-and-conversion-in-colonial-africa/
+- *The significance of African oral tradition in the making of African Christianity* – https://scielo.org.za/scielo.php?pid=S0259-94222021000200032&script=sci_arttext
+- *“Get Up … Take the Child … and Escape to Egypt”: Transforming Christianity into a Non-Western Religion in Africa* – https://onlinelibrary.wiley.com/doi/10.1111/j.1758-6631.2011.00077.x
+- AIATSIS: *First Peoples of Australia* – https://aiatsis.gov.au/explore/first-peoples-australia
+- AIATSIS: *Welcome to Country* – https://aiatsis.gov.au/explore/welcome-country
+- Queensland Curriculum: *Aboriginal lore* – https://www.qcaa.qld.edu.au/about/k-12-policies/aboriginal-torres-strait-islander-perspectives/resources/aboriginal-lore
+- Australian Indigenous HealthInfoNet: *Country, culture and spirituality* – https://healthinfonet.ecu.edu.au/learn/health-topics/social-and-emotional-wellbeing/country-culture-spirituality/
+- *Going Native: Converting Narratives in Tiwi Histories of Twentieth-Century Missions* – https://www.cambridge.org/core/journals/journal-of-ecclesiastical-history/article/abs/going-native-converting-narratives-in-tiwi-histories-of-twentiethcentury-missions/E65068C986A217320763EA95BA44F5A0
 
 ## Folgeschritt
 

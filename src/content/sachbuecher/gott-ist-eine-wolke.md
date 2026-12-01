@@ -27,7 +27,7 @@ tags: ["Sachbuch"]
 
 <h2>Ein Wegweiser zum Jetzt</h2>
 <p>
-  Durch inspirierende Reflexionen, philosophische Vertiefungen und praktische Ansätze öffnet jedes Kapitel neue Dimensionen des Erlebens. Das Werk richtet sich an Menschen, die eine authentische Verbindung zwischen Philosophie und alltäglicher Praxis suchen — jenseits dogmatischer Antworten, hin zu einem bewussteren Leben.
+  Durch inspirierende Reflexionen, philosophische Vertiefungen und praktische Ansätze öffnet jedes Kapitel neue Dimensionen des Erlebens. Das Werk richtet sich an Menschen, die eine authentische Verbindung zwischen Philosophie und alltäglicher Praxis suchen – jenseits dogmatischer Antworten, hin zu einem bewussteren Leben.
 </p>
 
 <p style="margin-top: 3rem; text-align: center; font-style: italic; color: var(--gold);">

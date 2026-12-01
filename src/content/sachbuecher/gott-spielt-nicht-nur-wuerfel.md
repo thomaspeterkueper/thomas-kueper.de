@@ -21,13 +21,13 @@ tags: ["Sachbuch"]
     <p style="font-size: 0.95rem;">Agenten entwickeln Symbole, um Informationen über Generationen zu bewahren.</p>
   <strong>Ebene V - VI</strong>
     <h3>Glaube & Metaphysik</h3>
-    <p style="font-size: 0.95rem;">Die Entstehung von Deutungsmustern für das Unbekannte — bis hin zur ersten Religion.</p>
+    <p style="font-size: 0.95rem;">Die Entstehung von Deutungsmustern für das Unbekannte – bis hin zur ersten Religion.</p>
 
 <p>„Als Erschaffer besitzen wir absolute Kontrolle über die Regeln, aber keinerlei Kontrolle über deren emergente Konsequenzen. Wir sind gleichzeitig allmächtig und ohnmächtig.“</p>
 
 <h2>Spiegel der Existenz</h2>
 <p>
-  Das Buch navigiert zwischen technischer Präzision und philosophischer Tiefe. Es knüpft an <strong>Karl Fristons Active Inference</strong> an und dialogiert mit <strong>Joscha Bachs Computermetaphysik</strong>. Wenn ein Renderer-Bug zur ersten religiösen Erfahrung eines KI-Agenten führen kann — was sagt das über unsere eigene Spiritualität aus?
+  Das Buch navigiert zwischen technischer Präzision und philosophischer Tiefe. Es knüpft an <strong>Karl Fristons Active Inference</strong> an und dialogiert mit <strong>Joscha Bachs Computermetaphysik</strong>. Wenn ein Renderer-Bug zur ersten religiösen Erfahrung eines KI-Agenten führen kann – was sagt das über unsere eigene Spiritualität aus?
 </p>
 
 <p style="margin-top: 3rem; text-align: center; font-style: italic; color: var(--gold);">

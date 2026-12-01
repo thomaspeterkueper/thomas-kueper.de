@@ -10,7 +10,7 @@ tags: ["Sachbuch"]
 
 <h2>Zwischen Zelle und Gesellschaft</h2>
 <p>
-  Von Tryptophan in der Milch über Dopamin-Kaskaden bis zu circadianen Synchronisationsmustern — jede zwischenmenschliche Begegnung hinterlässt biochemische Spuren. Das Buch verbindet rigorose Forschung mit praktischen Anwendungen:
+  Von Tryptophan in der Milch über Dopamin-Kaskaden bis zu circadianen Synchronisationsmustern – jede zwischenmenschliche Begegnung hinterlässt biochemische Spuren. Das Buch verbindet rigorose Forschung mit praktischen Anwendungen:
 </p>
 
 <strong>Molekulare Basis</strong>
@@ -23,7 +23,7 @@ tags: ["Sachbuch"]
     <h3>Zeitarchitekturen</h3>
     <p style="font-size: 0.95rem;">Wie gesellschaftliche Strukturen darüber entscheiden, ob vitales Leben und gesundes Altern möglich sind.</p>
 
-<p>„Echte Verbundenheit ist ein biochemisches Phänomen, das durch soziale Synchronisation entsteht — und durch Strukturen verhindert wird.“</p>
+<p>„Echte Verbundenheit ist ein biochemisches Phänomen, das durch soziale Synchronisation entsteht – und durch Strukturen verhindert wird.“</p>
 
 <h2>Wissenschaftlich. Praktisch. Radikal sozial.</h2>
 <p>
@@ -31,5 +31,5 @@ tags: ["Sachbuch"]
 </p>
 
 <p style="margin-top: 3rem; text-align: center; font-style: italic; color: var(--gold);">
-  Ein Buch über die Chemie zwischen uns — und die Gesellschaft, die sie ermöglicht.
+  Ein Buch über die Chemie zwischen uns – und die Gesellschaft, die sie ermöglicht.
 </p>

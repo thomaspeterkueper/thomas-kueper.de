@@ -21,30 +21,30 @@ tags: ["Sachbuch"]
 <h2>Die vier Grundprinzipien</h2>
 
 <p>
-  <strong>∅ Avi — Kreative Leere.</strong> <em>Aus der Stille kommt die Klarheit.</em> Die Kunst, im Nicht-Wissen zu verweilen und Mehrdeutigkeit als kreativen Nährboden zu nutzen.
+  <strong>∅ Avi – Kreative Leere.</strong> <em>Aus der Stille kommt die Klarheit.</em> Die Kunst, im Nicht-Wissen zu verweilen und Mehrdeutigkeit als kreativen Nährboden zu nutzen.
 </p>
 <p>
-  <strong>⇌ Reso — Resonanz.</strong> <em>Bedeutung entsteht im Zwischenraum.</em> Verstehen als schwingende Wechselwirkung zwischen Dir, dem Gegenstand und dem Kontext.
+  <strong>⇌ Reso – Resonanz.</strong> <em>Bedeutung entsteht im Zwischenraum.</em> Verstehen als schwingende Wechselwirkung zwischen Dir, dem Gegenstand und dem Kontext.
 </p>
 <p>
-  <strong>∫ Lume — Verkörperung.</strong> <em>Der Körper weiß mehr.</em> Die Einbeziehung somatischer Intelligenz, Emotionen und ganzheitlicher Wahrnehmung.
+  <strong>∫ Lume – Verkörperung.</strong> <em>Der Körper weiß mehr.</em> Die Einbeziehung somatischer Intelligenz, Emotionen und ganzheitlicher Wahrnehmung.
 </p>
 <p>
-  <strong>⊕ Kora — Integration.</strong> <em>Die Ganzheit umarmt den Widerspruch.</em> Paradoxien nicht auflösen, sondern in eine höhere Stimmigkeit integrieren.
+  <strong>⊕ Kora – Integration.</strong> <em>Die Ganzheit umarmt den Widerspruch.</em> Paradoxien nicht auflösen, sondern in eine höhere Stimmigkeit integrieren.
 </p>
 
 <h2>Verstehen in vier Bewegungen</h2>
 <p>
-  <strong>1. Leeren & Öffnen (∅ Avi)</strong> — Vorurteile und fixe Erwartungen loslassen. Bewusst sagen: „Ich weiß noch nicht, was das bedeutet."
+  <strong>1. Leeren & Öffnen (∅ Avi)</strong> – Vorurteile und fixe Erwartungen loslassen. Bewusst sagen: „Ich weiß noch nicht, was das bedeutet."
 </p>
 <p>
-  <strong>2. Lauschen & Wahrnehmen (⇌ Reso)</strong> — In Resonanz mit dem Gegenstand treten. Den Text auf sich wirken lassen. Körperreaktionen beobachten: Spannung? Wärme? Unruhe?
+  <strong>2. Lauschen & Wahrnehmen (⇌ Reso)</strong> – In Resonanz mit dem Gegenstand treten. Den Text auf sich wirken lassen. Körperreaktionen beobachten: Spannung? Wärme? Unruhe?
 </p>
 <p>
-  <strong>3. Verkörpern & Fühlen (∫ Lume)</strong> — Somatisches Wissen einbeziehen. Was sagt der Körper, das der Kopf noch nicht weiß?
+  <strong>3. Verkörpern & Fühlen (∫ Lume)</strong> – Somatisches Wissen einbeziehen. Was sagt der Körper, das der Kopf noch nicht weiß?
 </p>
 <p>
-  <strong>4. Integrieren & Transformieren (⊕ Kora)</strong> — Widersprüche produktiv zusammenführen. Paradoxien benennen ohne sie aufzulösen. Welche neue Handlungsmöglichkeit eröffnet sich?
+  <strong>4. Integrieren & Transformieren (⊕ Kora)</strong> – Widersprüche produktiv zusammenführen. Paradoxien benennen ohne sie aufzulösen. Welche neue Handlungsmöglichkeit eröffnet sich?
 </p>
 
 <h2>Keine Beliebigkeit</h2>
@@ -54,7 +54,7 @@ tags: ["Sachbuch"]
 
 <h2>Theoretische Fundierung</h2>
 <p>
-  Die Fluide Hermeneutik steht im Dialog mit Gadamers Horizontverschmelzung, Ricœurs Text als Vermittlung, Heideggers existenzialem Verstehen und Merleau-Pontys Leibphänomenologie. Sie erweitert diese Traditionen um systematische Verkörperung, transspezifische Kommunikation und digitale Prozessualität — und transformiert Hermeneutik von Rekonstruktion zu Ko-Kreation. Die philosophische Einbettung in die Omnizedenz versteht Realität als resonantes Feld, in dem die 28 Kernsymbole als Operatoren einer Resonanzgrammatik des Seins fungieren.
+  Die Fluide Hermeneutik steht im Dialog mit Gadamers Horizontverschmelzung, Ricœurs Text als Vermittlung, Heideggers existenzialem Verstehen und Merleau-Pontys Leibphänomenologie. Sie erweitert diese Traditionen um systematische Verkörperung, transspezifische Kommunikation und digitale Prozessualität – und transformiert Hermeneutik von Rekonstruktion zu Ko-Kreation. Die philosophische Einbettung in die Omnizedenz versteht Realität als resonantes Feld, in dem die 28 Kernsymbole als Operatoren einer Resonanzgrammatik des Seins fungieren.
 </p>
 
 <h2>Für wen?</h2>
@@ -63,11 +63,11 @@ tags: ["Sachbuch"]
 </p>
 
 <p style="font-style: italic; margin-top: 3rem;">
-  <strong>Verstehen als Mit-Schwingen im Feld des Lebens — achtsam, neugierig und offen für das Unerwartete.</strong>
+  <strong>Verstehen als Mit-Schwingen im Feld des Lebens – achtsam, neugierig und offen für das Unerwartete.</strong>
 </p>
 
 <h2>Begleittexte</h2>
 <p>
   <a href="/sachbuecher/fluide-hermeneutik/in-aktion/" style="border-bottom: 1px solid var(--gold); text-decoration: none; color: inherit;">Fluide Hermeneutik in Aktion →</a><br>
-  Die 7×3-Spirale als multidimensionales Deutungswerkzeug — demonstriert an Märchen, Wetterbericht und Börsenpromotion.
+  Die 7×3-Spirale als multidimensionales Deutungswerkzeug – demonstriert an Märchen, Wetterbericht und Börsenpromotion.
 </p>

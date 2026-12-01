@@ -1,4 +1,4 @@
-# REQ-KG-LEGAL-ACCESS-20260710 — Zentrale Rechtstexte aus dem KG beziehen
+# REQ-KG-LEGAL-ACCESS-20260710 – Zentrale Rechtstexte aus dem KG beziehen
 
 ## Target System
 `SYS:KUEPER:thomas-kueper`
@@ -61,7 +61,7 @@ Bis der öffentliche KG-Endpunkt verfügbar ist, beim Build aus dem öffentliche
 T.P.K.
 
 
-## Abschluss (2026-07-18) — Sofortkorrektur, volle KG-Anbindung noch offen
+## Abschluss (2026-07-18) – Sofortkorrektur, volle KG-Anbindung noch offen
 
 Bei der Prüfung fiel auf: die live Impressum-Seite und der sitesweite Footer
 zeigten eine veraltete Adresse (Bogenstraße 15, 59486 Sundern) und E-Mail
@@ -78,6 +78,6 @@ Neue E-Mail: t.kueper@camaleo.de.
 
 **Noch offen (ursprünglicher Auftragsumfang):** die vollständige,
 build-/serverseitige Anbindung an die KG-Registry (`impressum-master.json`,
-`registry/legal/*`) statt statischer Werte — analog zur bereits bei
+`registry/legal/*`) statt statischer Werte – analog zur bereits bei
 `contracomology` umgesetzten `getLegalInfo()`-Anbindung mit KG-Fallback.
 Das ist eine echte Implementierungsaufgabe, nicht Teil dieser Sofortkorrektur.

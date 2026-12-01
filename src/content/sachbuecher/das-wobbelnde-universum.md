@@ -23,7 +23,7 @@ tags: ["Sachbuch"]
     <h3>Verantwortung</h3>
     <p style="font-size: 0.95rem;">Wenn unsere Resonanz die Gesetze des Kosmos beeinflusst, wird Physik zu einer moralischen Disziplin.</p>
 
-<p>„Das ist nicht Science-Fiction — das ist die Wissenschaft von morgen. Physik als Resonanzlehre eines lebendigen Kosmos.“</p>
+<p>„Das ist nicht Science-Fiction – das ist die Wissenschaft von morgen. Physik als Resonanzlehre eines lebendigen Kosmos.“</p>
 
 <h2>Von der Krise zur Revolution</h2>
 <p>
