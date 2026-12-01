@@ -65,7 +65,7 @@ const jsonLd = {
     .al-format{border-left:2px solid var(--border);padding-left:1.75rem;transition:border-color .3s}
     .al-format:hover{border-left-color:var(--gold)}
     .al-format h3{font-size:1.9rem;font-weight:300;margin-bottom:.75rem}
-    .al-format p{font-family:'Lora',serif;font-size:1rem;color:#555;line-height:1.8;font-style:italic;margin-bottom:1.25rem}
+    .al-format p{font-family:'Lora',serif;font-size:1rem;color:#555;line-height:1.8;font-style:italic}
 
     .al-list{list-style:none;display:flex;flex-direction:column;gap:0;border-top:1px solid var(--border)}
     .al-event{display:grid;grid-template-columns:110px 1fr;gap:2.5rem;padding:2.5rem 0;border-bottom:1px solid var(--border)}
@@ -139,12 +139,10 @@ const jsonLd = {
         <div class="al-format">
           <h3>Konzerte</h3>
           <p>Musik in Hörweite: kleine Abende am Flügel, bei denen jede Pause mitklingt.</p>
-          <a href="/kontrakomologie" class="al-link">Wie ich Musik höre &rarr;</a>
         </div>
         <div class="al-format">
           <h3>Lesungen</h3>
           <p>Texte, die laut gelesen werden wollen – aus Romanen und Essays, mit Zeit für das Gespräch danach.</p>
-          <a href="/romane" class="al-link">Zu den Büchern &rarr;</a>
         </div>
         <div class="al-format">
           <h3>Ausstellungen</h3>
@@ -178,7 +176,6 @@ const jsonLd = {
                   {t.data.anmeldung && (
                     <a href={artloungeMailto(`Anmeldung: ${t.data.title}`)} class="al-link">Platz anfragen &rarr;</a>
                   )}
-                  {t.data.werk && <a href={t.data.werk} class="al-link">Zum Werk &rarr;</a>}
                 </div>
               </div>
             </li>

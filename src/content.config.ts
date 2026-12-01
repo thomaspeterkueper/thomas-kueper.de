@@ -78,7 +78,6 @@ const artlounge = defineCollection({
     art: z.enum(['Konzert', 'Lesung', 'Ausstellung', 'Gespräch', 'Abend']),
     description: z.string(),
     mitwirkende: z.string().optional(),
-    werk: z.string().optional(),
     anmeldung: z.boolean().default(true),
     draft: z.boolean().default(false),
   }),

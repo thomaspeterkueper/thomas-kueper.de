@@ -15,7 +15,6 @@
 #   art          Konzert | Lesung | Ausstellung | Gespräch | Abend
 #   description  ein bis zwei Sätze für die Programmliste
 #   mitwirkende  optional, z. B. "Thomas Peter Küper (Flügel)"
-#   werk         optional, interner Link zum passenden Werk, z. B. "/romane/wunschdieb"
 #   anmeldung    true = Hinweis „Anmeldung per Mail“ wird angezeigt
 #   draft        true = noch nicht veröffentlichen
 title: "Titel des Abends"
@@ -24,7 +23,6 @@ uhrzeit: "19:30"
 art: Lesung
 description: "Ein bis zwei Sätze, worum es an diesem Abend geht."
 mitwirkende: "Thomas Peter Küper"
-werk: "/romane/wunschdieb"
 anmeldung: true
 draft: true
 ---
