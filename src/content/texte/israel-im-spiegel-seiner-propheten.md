@@ -1,14 +1,14 @@
 ---
 title: "Israel im Spiegel seiner eigenen Propheten"
 subtitle: "Erwählung, Macht und Verantwortung"
-description: "Zwei Erinnerungen an biblische Erzählungen und die Frage, was Menschen aus einer Geschichte lernen können, die ihre eigenen Fehler bewahrt."
+description: "Biblische Erzählungen und prophetische Selbstkritik als Spiegel für Macht, Vergeltung und menschliche Verantwortung."
 kategorie: "denken"
 typ: "Essay"
 tags: ["Essay","Theologie","Bibel","Verantwortung","Macht","Omnizedenz","Prophetie"]
 date: "2026-12-20"
 createdDate: "2026-12-20"
 revisedDate: "2026-12-20"
-version: "0.2 – Autorenfassung"
+version: "0.3 – Autorenfassung"
 author: "Thomas Peter Küper"
 order: 90
 draft: false
@@ -18,9 +18,9 @@ draft: false
 
 ---
 
-Zum zweiten Mal erinnerten mich Nachrichten aus Israel an eine Geschichte aus der Bibel.
+Als ich die Bilder der Zerstörung im Gazastreifen sah, musste ich an die Geschichte von Dina und Sichem in der Genesis denken.
 
-Beim ersten Mal waren es die Bilder der Zerstörung im Gazastreifen. Ich musste an die Geschichte von Dina und Sichem in der Genesis denken. Am 20. Dezember 2026 las ich eine [Meldung über Benjamin Netanjahus Aufruf zu Protesten gegen die Regierung seines Nachfolgers Gadi Eisenkot](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html). Wieder fiel mir eine biblische Erzählung ein, diesmal die Geschichte Sauls und Davids.
+Am 20. Dezember 2026 las ich bei ntv eine [Meldung über den abgewählten israelischen Ministerpräsidenten Benjamin Netanjahu](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html). Er hatte seine Anhänger zu weiteren Protesten gegen die Regierung seines Nachfolgers Gadi Eisenkot aufgerufen. Wieder fiel mir eine biblische Erzählung ein, diesmal die Geschichte Sauls und Davids.
 
 Mich beschäftigt daran weniger die Frage, ob die Bibel unsere Gegenwart vorhergesagt hat. Mich beschäftigt die Frage, weshalb uns unsere Gegenwart aus einem Jahrtausende alten Buch so vertraut erscheint.
 
@@ -86,7 +86,7 @@ Sicherheit ist eine berechtigte Aufgabe einer politischen Gemeinschaft. Doch das
 
 Amos verbindet die besondere Beziehung zwischen Gott und Israel gerade mit der Verantwortung für das eigene Tun (Amos 3,2). Aus der Nähe zu Gott folgt dort keine moralische Unangreifbarkeit.
 
-Amos stellt die Gerechtigkeit auch über einen religiösen Kult, der mit Unrecht einhergeht (Amos 5,21–24).
+Amos stellt die Gerechtigkeit auch über einen religiösen Kult, der mit Unrecht einhergeht (Amos 5,21–24). Micha kritisiert diejenigen, die ihre öffentliche oder religiöse Stellung zum eigenen Vorteil nutzen und dennoch auf Gottes Schutz vertrauen (Micha 3,9–12). Jeremia warnt davor, im Tempel eine Garantie für Sicherheit zu sehen, während anderen Menschen Unrecht geschieht (Jeremia 7,1–15).
 
 Das ist ein Gedanke, der mich über das Judentum hinaus interessiert.
 
@@ -118,8 +118,8 @@ Und ob wir uns dabei selbst in den Spiegel stellen.
 
 ## Quellen und Bezugspunkte
 
-- Bibel (Lutherbibel 2017): [Genesis 34](https://www.bibleserver.com/LUT/1.Mose34), [Genesis 49,5–7](https://www.bibleserver.com/LUT/1.Mose49), [1. Samuel 8](https://www.bibleserver.com/LUT/1.Samuel8), [1. Samuel 18](https://www.bibleserver.com/LUT/1.Samuel18), [2. Samuel 12](https://www.bibleserver.com/LUT/2Sam12), [Amos 3](https://www.bibleserver.com/LUT/Amos3), [Amos 5](https://www.bibleserver.com/LUT/Amos5), [Jona 3](https://www.bibleserver.com/LUT/Jona3) und [Jona 4](https://www.bibleserver.com/LUT/Jona4).
-- Nachrichtenanlass: [ntv, 20. Dezember 2026](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html).
+- Bibel (Lutherbibel 2017): [Genesis 34](https://www.bibleserver.com/LUT/1.Mose34), [Genesis 49,5–7](https://www.bibleserver.com/LUT/1.Mose49), [1. Samuel 8](https://www.bibleserver.com/LUT/1.Samuel8), [1. Samuel 18](https://www.bibleserver.com/LUT/1.Samuel18), [2. Samuel 12](https://www.bibleserver.com/LUT/2Sam12), [Amos 3](https://www.bibleserver.com/LUT/Amos3), [Amos 5](https://www.bibleserver.com/LUT/Amos5), [Micha 3](https://www.bibleserver.com/LUT/Micha3), [Jeremia 7](https://www.bibleserver.com/LUT/Jeremia7), [Jona 3](https://www.bibleserver.com/LUT/Jona3) und [Jona 4](https://www.bibleserver.com/LUT/Jona4).
+- Nachrichtenanlass: [ntv, 20. Dezember 2026](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html); [WELT, 19. Dezember 2026](https://www.welt.de/article6b2700318046f03a1d38de95).
 - Hintergrund: [United States Holocaust Memorial Museum: Antisemitism](https://encyclopedia.ushmm.org/content/en/article/antisemitism?series=121); [UN-Untersuchungskommission, Bericht A/HRC/56/26, Juni 2024](https://www.un.org/unispal/sites/default/files/2024/06/a-hrc-56-26-auv.pdf); [UN: Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [UNOSAT: Schadensanalyse, 31. Oktober 2025](https://unosat.org/products/4213).
 
 ---
