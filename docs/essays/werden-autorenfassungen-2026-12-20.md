@@ -22,3 +22,10 @@ Israel: Persönliche Assoziation statt Gleichsetzung historischer Ereignisse. An
 Vor Freigabe der theologischen Texte den derzeitigen feststehenden Einleitungstext „Sechs Essays“ auf der Texte-Übersicht an die tatsächliche Reihe anpassen; bestehende Reihenfolge nicht stillschweigend ändern. Fortbestehende historische Datierungen unverändert.
 
 Keine automatisierte Publikation; keine Änderung an bestehenden veröffentlichten Texten. 
+
+## Fortsetzung der Reihe (20.12.2026)
+
+- Die Zeit des Werdens (Autorenfassung 0.1) – Langfassung OMNI: `docs/essays/04-die-zeit-des-werdens.md`.
+- Die Stimmen, die fehlen (Autorenfassung 0.1) – Langfassung OMNI: `docs/essays/07-die-stimmen-die-fehlen.md`.
+
+Abgleich: OMNI Kanonstand 24.09.2026 und Konsistenznotiz 15.11.2026; Fluide Hermeneutik Leitfäden 1.1/2.1; Kontrakomologie Zeitformen, kontrakomologisches Lesen und Diagnosefragen. Keine musikalische Zeitform als physikalischen Beweis ausgeben; fehlende historische Perspektive nicht mit impliziter kompositorischer Stimme gleichsetzen. Beide Fassungen bleiben draft: true. Verlinkung der endgültigen Buchkapitel bei deren Publikation ergänzen.
