@@ -1,5 +1,6 @@
 ---
 // Dateipfad: src/pages/kontrakomologie/[slug].astro
+import TextDates from '../../components/TextDates.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection, render } from 'astro:content';
 
@@ -180,6 +181,7 @@ const richtungLabels: Record<string, string> = {
       <span class="subtitle">{entry.data.subtitle}</span>
     )}
     <span class="author">Thomas Peter Küper</span>
+    <TextDates sourcePath={`src/content/kontrakomologie/${entry.id}`} createdDate={entry.data.createdDate} revisedDate={entry.data.revisedDate} version={entry.data.version} />
 
     <Content />
 

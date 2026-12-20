@@ -5,6 +5,9 @@ const romane = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    createdDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    revisedDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    version: z.string().optional(),
     genre: z.string().optional(),
     description: z.string().optional(),
     status: z.string().optional(),
@@ -30,6 +33,9 @@ const kontrakomologie = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    createdDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    revisedDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    version: z.string().optional(),
     subtitle: z.string().optional(),
     description: z.string().optional(),
     kategorie: z.enum(['pop', 'klassik', 'jazz', 'grundlagen','literatur', 'eigenes-werk', 'neue-musik']).optional(),
@@ -46,6 +52,9 @@ const texte = defineCollection({
   type: 'content',
   schema: z.object({
     title: z.string(),
+    createdDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    revisedDate: z.string().regex(/^\d{4}(?:-\d{2}(?:-\d{2})?)?$/).optional(),
+    version: z.string().optional(),
     subtitle: z.string().optional(),
     description: z.string(),
     kategorie: z.enum([

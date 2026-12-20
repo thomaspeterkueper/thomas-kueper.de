@@ -3,6 +3,7 @@
 // Beschreibung: Dynamisches Rendering einzelner Texte aus der Content Collection.
 // Jede .md-Datei in src/content/texte/ wird automatisch als Seite verfügbar.
 
+import TextDates from '../../components/TextDates.astro';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 
@@ -329,6 +330,7 @@ const katLabel = katLabels[entry.data.kategorie] || entry.data.kategorie;
       <span class="typ-badge">{entry.data.typ}</span>
       {entry.data.author}
     </span>
+    <TextDates sourcePath={`src/content/texte/${entry.id}`} createdDate={entry.data.createdDate} revisedDate={entry.data.revisedDate} version={entry.data.version} legacyDate={entry.data.date} />
   </section>
 
   <!-- Content (rendered Markdown) -->
