@@ -8,7 +8,7 @@ tags: ["Essay","Theologie","Bibel","Verantwortung","Macht","Omnizedenz","Prophet
 date: "2026-12-20"
 createdDate: "2026-12-20"
 revisedDate: "2026-12-20"
-version: "0.3 – Autorenfassung"
+version: "0.4 – Autorenfassung"
 author: "Thomas Peter Küper"
 order: 90
 draft: false
@@ -18,9 +18,15 @@ draft: false
 
 ---
 
-Als ich die Bilder der Zerstörung im Gazastreifen sah, musste ich an die Geschichte von Dina und Sichem in der Genesis denken.
+Zweimal haben mich die Ereignisse in Israel und im Gazastreifen an Geschichten aus der Bibel erinnert.
 
-Am 20. Dezember 2026 las ich bei ntv eine [Meldung über den abgewählten israelischen Ministerpräsidenten Benjamin Netanjahu](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html). Er hatte seine Anhänger zu weiteren Protesten gegen die Regierung seines Nachfolgers Gadi Eisenkot aufgerufen. Wieder fiel mir eine biblische Erzählung ein, diesmal die Geschichte Sauls und Davids.
+Der erste Gedanke kam mir, als ich die Bilder der fortschreitenden Zerstörung im Gazastreifen sah. Ich erinnerte mich an die Geschichte von Dina und Sichem im ersten Buch Mose. Dort führt das Unrecht, das einer Frau angetan wird, zu einem Rachefeldzug ihrer Brüder gegen eine ganze Stadt. Mich beschäftigte die Frage, wie aus erfahrenem Unrecht neues Unrecht entstehen kann.
+
+Am 20. Dezember 2026 las ich bei ntv eine [Meldung über den abgewählten israelischen Ministerpräsidenten Benjamin Netanjahu](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html). Er hatte seine Anhänger dazu aufgerufen, weiter gegen die Regierung seines Nachfolgers Gadi Eisenkot zu demonstrieren, bis diese gestürzt sei. Laut einem weiteren Bericht rief er dabei auch zum Verzicht auf Gewalt auf.
+
+Wieder erinnerte ich mich an eine biblische Erzählung, diesmal an die Geschichte Sauls und Davids.
+
+Diese beiden Erinnerungen waren der Anlass für diesen Text.
 
 Mich beschäftigt daran weniger die Frage, ob die Bibel unsere Gegenwart vorhergesagt hat. Mich beschäftigt die Frage, weshalb uns unsere Gegenwart aus einem Jahrtausende alten Buch so vertraut erscheint.
 
