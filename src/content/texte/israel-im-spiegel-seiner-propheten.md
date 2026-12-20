@@ -12,6 +12,7 @@ version: "0.6 – Autorenfassung"
 author: "Thomas Peter Küper"
 order: 90
 draft: false
+unlisted: true
 ---
 
 *Thomas Peter Küper*

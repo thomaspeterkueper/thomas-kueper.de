@@ -8,7 +8,8 @@ const mishkenazSubpages = ['grammatik', 'proto-mishkenaz', 'rueckuebersetzung', 
 
 export default defineConfig({
   site: 'https://thomas-kueper.de',
-  integrations: [sitemap()],
+  // Nicht gelistete Texte (unlisted: true im Frontmatter) gehören nicht in die Sitemap.
+  integrations: [sitemap({ filter: (page) => !page.includes('/texte/israel-im-spiegel-seiner-propheten') })],
   redirects: Object.fromEntries(
     mishkenazSubpages.map((page) => [`/mishkenaz/${page}`, `https://mishkenaz.org/${page}/`]),
   ),

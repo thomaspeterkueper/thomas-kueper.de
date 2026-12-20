@@ -74,6 +74,8 @@ const texte = defineCollection({
     author: z.string().default('Thomas Peter Küper'),
     order: z.number().default(99),
     draft: z.boolean().default(false),
+    // unlisted: Seite ist über den Link erreichbar, erscheint aber nicht in der Rubrik, ist noindex und fehlt in der Sitemap
+    unlisted: z.boolean().default(false),
   }),
 });
 

@@ -37,7 +37,8 @@ const katLabel = katLabels[entry.data.kategorie] || entry.data.kategorie;
 
 <BaseLayout
   title={`${entry.data.title} – Thomas Peter Küper`}
-  description={entry.data.description}>
+  description={entry.data.description}
+  noindex={entry.data.unlisted}>
 
   <style is:inline>
     /* Seitenhintergrund creme */

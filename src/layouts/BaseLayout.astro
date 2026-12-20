@@ -1,5 +1,5 @@
 ---
-const { title, description } = Astro.props;
+const { title, description, noindex } = Astro.props;
 import headerAvatar from '../assets/header-avatar.jpg';
 ---
 
@@ -9,6 +9,7 @@ import headerAvatar from '../assets/header-avatar.jpg';
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content={description || 'Thomas Peter Küper – Autor, Weltenbauer und Entwickler von Ideen.'} />
+  {noindex && <meta name="robots" content="noindex, nofollow" />}
   <title>{title ? `${title} | Thomas Peter Küper` : 'Thomas Peter Küper – Autor'}</title>
 
   <style is:inline>
