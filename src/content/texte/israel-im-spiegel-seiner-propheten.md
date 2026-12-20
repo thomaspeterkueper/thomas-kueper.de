@@ -1,0 +1,127 @@
+---
+title: "Israel im Spiegel seiner eigenen Propheten"
+subtitle: "Erwählung, Macht und Verantwortung"
+description: "Zwei Erinnerungen an biblische Erzählungen und die Frage, was Menschen aus einer Geschichte lernen können, die ihre eigenen Fehler bewahrt."
+kategorie: "denken"
+typ: "Essay"
+tags: ["Essay","Theologie","Bibel","Verantwortung","Macht","Omnizedenz","Prophetie"]
+date: "2026-12-20"
+createdDate: "2026-12-20"
+revisedDate: "2026-12-20"
+version: "0.2 – Autorenfassung"
+author: "Thomas Peter Küper"
+order: 90
+draft: false
+---
+
+*Thomas Peter Küper*
+
+---
+
+Zum zweiten Mal erinnerten mich Nachrichten aus Israel an eine Geschichte aus der Bibel.
+
+Beim ersten Mal waren es die Bilder der Zerstörung im Gazastreifen. Ich musste an die Geschichte von Dina und Sichem in der Genesis denken. Am 20. Dezember 2026 las ich eine [Meldung über Benjamin Netanjahus Aufruf zu Protesten gegen die Regierung seines Nachfolgers Gadi Eisenkot](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html). Wieder fiel mir eine biblische Erzählung ein, diesmal die Geschichte Sauls und Davids.
+
+Mich beschäftigt daran weniger die Frage, ob die Bibel unsere Gegenwart vorhergesagt hat. Mich beschäftigt die Frage, weshalb uns unsere Gegenwart aus einem Jahrtausende alten Buch so vertraut erscheint.
+
+Und noch etwas ist bemerkenswert an diesem Buch: Auch das Versagen der eigenen Könige wird nicht verschwiegen.
+
+Es wird überliefert.
+
+Das biblische Israel, das Judentum und der moderne Staat Israel sind nicht gleichzusetzen. Ebenso wenig darf das Handeln einer Regierung einem ganzen Volk zugerechnet werden. Als deutsch und christlich geprägter Leser habe ich zudem die Geschichte des christlichen Antijudaismus mitzudenken. Prophetische Selbstkritik ist eine jüdische Tradition, keine christliche Entdeckung. Wenn ich diese Texte lese, stehe auch ich vor ihrem Spiegel.
+
+---
+
+## Die Macht
+
+Als die Israeliten einen König verlangen, haben sie dafür einen Grund: Die Söhne Samuels beugen das Recht. Doch Samuel warnt sie auch davor, wie ein König seine Macht gebrauchen könnte (1. Samuel 8). Die Ordnung, von der die Menschen sich Schutz und Recht erhoffen, kann beginnen, sie selbst für die Zwecke des Herrschers in Anspruch zu nehmen.
+
+In Saul begegnet uns ein König, der in David zunehmend eine Gefahr für seine Stellung sieht (1. Samuel 18). Die Erzählung ist keine unbeteiligte Chronik des Machtwechsels. Aber sie macht eine Versuchung sichtbar, die wir auch ohne Könige kennen: das eigene politische Überleben mit dem Wohlergehen des Landes zu verwechseln.
+
+Eine demokratische Auseinandersetzung ist kein antiker Thronkampf. Opposition und friedlicher Protest sind legitime Formen politischen Handelns. Die Frage, die ich aus der Erzählung mitnehme, ist eine andere: Wann beginnt die Macht, dem eigenen Erhalt zu dienen, statt der Gemeinschaft?
+
+Und selbst David wird später nicht verschont. Nathan erzählt ihm eine Geschichte über einen reichen Mann, der einem Armen sein einziges Lamm nimmt. David empört sich über das Unrecht. Erst dann eröffnet ihm Nathan, dass er gerade über sich selbst geurteilt hat (2. Samuel 12).
+
+Was für eine eigentümliche Überlieferung: Sie erzählt nicht nur, warum ein König an die Macht gelangt. Sie bewahrt auch die Stimme des Menschen, der ihm widerspricht.
+
+---
+
+## Die Stimme, die fehlt
+
+Im vierunddreißigsten Kapitel der Genesis wird von der sexuellen Gewalt an Dina erzählt. Simeon und Levi, ihre Brüder, üben Vergeltung an den Männern der Stadt. Die Erzählung berichtet auch von Plünderung und der Gefangennahme von Frauen und Kindern.
+
+Das Unrecht an Dina wird zur Begründung von Gewalt, die weit über den Verantwortlichen für die Tat hinausgeht.
+
+Jakob fürchtet zunächst die Folgen für seine Familie. Die Brüder rechtfertigen ihr Handeln mit dem, was ihrer Schwester widerfahren ist. In Jakobs späteren Worten begegnet uns schließlich eine ausdrückliche Verurteilung ihres Zorns und ihrer Gewalt (Genesis 49,5–7).
+
+Aber was denkt Dina?
+
+Die Schrift lässt sie in dieser Geschichte nicht selbst zu Wort kommen. Andere sprechen über sie, entscheiden und handeln in ihrem Namen. Wir wissen nicht, ob sie deren Handeln gebilligt hätte. Wir wissen nicht, welches Leben sie sich nach dem erlittenen Unrecht wünschte.
+
+Diese Leerstelle ist für mich ebenso bemerkenswert wie die spätere Verurteilung der Vergeltung. Denn selbst dort, wo Menschen für einen anderen einzutreten glauben, können sie ihm die Möglichkeit nehmen, selbst zu bestimmen, was in seinem Namen geschieht.
+
+Das ist eine der Fragen, aus denen meine Fluide Hermeneutik und das kontrakomologische Lesen entstanden sind: Wer kommt in einer Geschichte vor, ohne dass wir wirklich erfahren, wie dieser Mensch sie erlebt hat?
+
+Eine fehlende Stimme wahrzunehmen bedeutet nicht, an ihrer Stelle zu sprechen.
+
+---
+
+## Angst und Gerechtigkeit
+
+Die Geschichte Sichems lässt sich nicht unmittelbar auf die Gegenwart übertragen. Sie belegt weder eine Absicht heutiger Verantwortlicher noch erlaubt sie, zwei historisch verschiedene Konflikte gleichzusetzen.
+
+Aber sie lässt mich fragen, ob erfahrenes Unrecht jemals ausreicht, um jedes Handeln zu rechtfertigen, das mit ihm begründet wird.
+
+Zur jüdischen Geschichte gehören Verfolgung, Vertreibung und die Schoah. Auch die von der Hamas geführten Angriffe vom 7. Oktober 2023, die Gewalt gegen Zivilisten und die Geiselnahmen haben die Bedrohung israelischer Menschen auf furchtbare Weise sichtbar gemacht. Zur palästinensischen Geschichte gehören Vertreibung, Besatzung und Heimatverlust; im Krieg im Gazastreifen sind ganze Lebenszusammenhänge zerstört worden.
+
+Keine dieser Erfahrungen lässt sich gegen eine andere aufrechnen. Die Anerkennung des einen Leids verlangt nicht, das andere zu übersehen.
+
+Sicherheit ist eine berechtigte Aufgabe einer politischen Gemeinschaft. Doch das Streben nach Sicherheit hebt die Würde anderer Menschen nicht auf. Gerade dort, wo Angst Entscheidungen prägt, wird es schwer, den Menschen jenseits der eigenen Gemeinschaft noch als Menschen wahrzunehmen.
+
+**Die moralische Verantwortung des Menschen beginnt nicht erst dort, wo seine Angst endet.**
+
+---
+
+## Erwählung
+
+Amos verbindet die besondere Beziehung zwischen Gott und Israel gerade mit der Verantwortung für das eigene Tun (Amos 3,2). Aus der Nähe zu Gott folgt dort keine moralische Unangreifbarkeit.
+
+Amos stellt die Gerechtigkeit auch über einen religiösen Kult, der mit Unrecht einhergeht (Amos 5,21–24).
+
+Das ist ein Gedanke, der mich über das Judentum hinaus interessiert.
+
+Wer eine Überzeugung besitzt, kann sie als Maßstab verwenden, an dem er sein eigenes Handeln prüft. Er kann sie aber auch als Begründung dafür verwenden, weshalb sein Handeln bereits richtig sein müsse.
+
+Das gilt ebenso für Christen, Muslime und für Menschen, deren höchste Überzeugungen keine religiösen sind.
+
+Erwählung ist kein Freispruch. Sie ist ein Auftrag.
+
+---
+
+## Die Möglichkeit eines anderen Weges
+
+Vielleicht besteht eine der größten Leistungen der alten Schriften darin, dass sie nicht nur erzählen, wohin menschliches Handeln geführt hat. Sie erzählen auch, wohin es nicht führen musste.
+
+Jona kündigt den Untergang Ninives an. Die Menschen ändern ihr Verhalten, und das angekündigte Unheil bleibt aus. Doch Jona ist über die Verschonung der Stadt erzürnt. Gott stellt ihm die Frage nach seinem Erbarmen mit den Menschen und Tieren Ninives. Ob Jona diese Frage am Ende annimmt, lässt die Erzählung offen.
+
+Vielleicht liegt der Erfolg seiner Warnung nicht darin, recht zu behalten, sondern darin, dass das angekündigte Unheil nicht eintreten musste.
+
+Eine Gemeinschaft, die aus einer Warnung lernt, muss nicht jedes Unrecht bis zu seiner letzten Konsequenz verwirklichen, um zu erfahren, wohin es führt.
+
+Die entscheidende Frage lautet deshalb für mich nicht, ob sich Israels Geschichte wiederholt.
+
+Sie lautet, ob wir bereit sind, aus einer Geschichte zu lernen, deren grundlegende Konflikte uns seit Jahrtausenden bekannt sind.
+
+Und ob wir uns dabei selbst in den Spiegel stellen.
+
+---
+
+## Quellen und Bezugspunkte
+
+- Bibel (Lutherbibel 2017): [Genesis 34](https://www.bibleserver.com/LUT/1.Mose34), [Genesis 49,5–7](https://www.bibleserver.com/LUT/1.Mose49), [1. Samuel 8](https://www.bibleserver.com/LUT/1.Samuel8), [1. Samuel 18](https://www.bibleserver.com/LUT/1.Samuel18), [2. Samuel 12](https://www.bibleserver.com/LUT/2Sam12), [Amos 3](https://www.bibleserver.com/LUT/Amos3), [Amos 5](https://www.bibleserver.com/LUT/Amos5), [Jona 3](https://www.bibleserver.com/LUT/Jona3) und [Jona 4](https://www.bibleserver.com/LUT/Jona4).
+- Nachrichtenanlass: [ntv, 20. Dezember 2026](https://www.n-tv.de/politik/Netanjahu-ruft-Anhaenger-zum-Sturz-von-Eisenkot-auf-id31664520.html).
+- Hintergrund: [United States Holocaust Memorial Museum: Antisemitism](https://encyclopedia.ushmm.org/content/en/article/antisemitism?series=121); [UN-Untersuchungskommission, Bericht A/HRC/56/26, Juni 2024](https://www.un.org/unispal/sites/default/files/2024/06/a-hrc-56-26-auv.pdf); [UN: Geschichte der Palästinafrage](https://www.un.org/unispal/en/history); [UNOSAT: Schadensanalyse, 31. Oktober 2025](https://unosat.org/products/4213).
+
+---
+
+*Verwandte Gedanken: [Zwei Deutungen eines Berges](/texte/isaak) und [Kontrakomologisch lesen](/kontrakomologie/kontrakomologisch-lesen). Die philosophische Vertiefung entsteht auf [omnizedenz.org](https://omnizedenz.org/).*
