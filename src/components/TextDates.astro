@@ -1,0 +1,40 @@
+---
+import history from '../data/text-dates.json';
+type History = {
+  legacyDate?: string; firstSeen: string; firstCommit: string;
+  stand: string; standCommit: string; standReason: string; revisionVerified: boolean;
+};
+interface Props {
+  sourcePath: string;
+  createdDate?: string;
+  revisedDate?: string;
+  version?: string;
+  legacyDate?: string;
+  webText?: boolean;
+}
+const { sourcePath, createdDate, revisedDate, version, legacyDate, webText = false } = Astro.props;
+const records: Record<string, History> = history;
+const record = records[sourcePath] ?? records[sourcePath + '.md'];
+const legacy = legacyDate || record?.legacyDate;
+const format = (date: string) => {
+  const match = /^(\d{4})(?:-(\d{2})(?:-(\d{2}))?)?$/.exec(date);
+  if (!match) return date;
+  return match[3] ? `${match[3]}.${match[2]}.${match[1]}` : match[2] ? `${match[2]}.${match[1]}` : match[1];
+};
+const repo = 'https://github.com/thomaspeterkueper/thomas-kueper.de/commit/';
+---
+<div class="text-dates">
+  {webText && <span class="scope">Datierung des Webtexts (nicht des Buchmanuskripts)</span>}
+  <span>Entstanden: {createdDate ? <time datetime={createdDate}>{format(createdDate)}</time> : legacy ? <>{format(legacy)} (bisherige Datierung)</> : <>nicht genau belegt</>}
+    {!createdDate && record && <> · <a href={repo + record.firstCommit} title="Erster dokumentierter Stand dieses Dateipfads in Git">spätestens {format(record.firstSeen)} dokumentiert</a></>}
+  </span>
+  <span>Letzte Überarbeitung: {revisedDate ? <time datetime={revisedDate}>{format(revisedDate)}</time> : record?.revisionVerified ? <a href={repo + record.standCommit} title={record.standReason}>{format(record.stand)} (Git-Beleg)</a> : <>nicht eindeutig belegt{record && <> · <a href={repo + record.standCommit} title={record.standReason}>dokumentierter Stand: {format(record.stand)}</a></>}</>}
+  </span>
+  {version && <span>Fassung: {version}</span>}
+</div>
+<style>
+  .text-dates { font: 400 .8rem/1.6 'Lato', sans-serif; color: inherit; margin: .75rem 0 1.5rem; opacity: .8; text-align: inherit; }
+  .text-dates span { display: block; }
+  .text-dates .scope { font-style: italic; }
+  .text-dates a { color: inherit; text-decoration: underline; text-underline-offset: .15em; }
+</style>
