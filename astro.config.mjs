@@ -10,7 +10,11 @@ export default defineConfig({
   site: 'https://thomas-kueper.de',
   // Nicht gelistete Texte (unlisted: true im Frontmatter) gehören nicht in die Sitemap.
   integrations: [sitemap({ filter: (page) => !page.includes('/texte/israel-im-spiegel-seiner-propheten') })],
-  redirects: Object.fromEntries(
-    mishkenazSubpages.map((page) => [`/mishkenaz/${page}`, `https://mishkenaz.org/${page}/`]),
-  ),
+  redirects: {
+    ...Object.fromEntries(
+      mishkenazSubpages.map((page) => [`/mishkenaz/${page}`, `https://mishkenaz.org/${page}/`]),
+    ),
+    // Zentrale Nutzungsbedingungen: gelten für jede Seite, die auf sie verweist; keine eigene Kopie.
+    '/nutzungsbedingungen': 'https://www.kueper.com/nutzungsbedingungen',
+  },
 });
